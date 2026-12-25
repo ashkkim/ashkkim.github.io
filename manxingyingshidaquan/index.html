@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>满星影视大全在线观看_高清影视聚合平台_热播剧免费追更</title>
+<meta name="description" content="满星影视大全在线观看，聚合电影、电视剧、动漫与综艺资源，提供高清流畅播放与片单推荐，帮助你快速找到想看的影视内容。">
+<meta name="keywords" content="满星影视大全在线观看,影视聚合,高清电影,热播剧,免费追更">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b5bfd;
+  --brand-dark:#2539b8;
+  --brand-light:#eef1ff;
+  --accent:#ff7a4d;
+  --ink:#161b2e;
+  --ink-2:#414a63;
+  --muted:#7b849e;
+  --line:#e3e7f2;
+  --bg:#f7f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,45,110,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;white-space:nowrap;
+}
+.logo span.mark{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--ink-2);
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#dfe6ff 0%,transparent 60%),
+    radial-gradient(700px 380px at 95% 0%,#ffe9df 0%,transparent 55%),
+    linear-gradient(180deg,#ffffff, #f4f7ff);
+  padding:3.4rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.3;margin:.9rem 0 .7rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s, box-shadow .18s, background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(59,91,253,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats small{color:var(--muted);font-size:.82rem}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(30,45,110,.18);
+  border:1px solid #fff;background:#fff;
+}
+.hero-visual img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;letter-spacing:.4px}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase}
+
+/* 搜索 */
+.search-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+}
+.search-panel input{
+  flex:1 1 240px;min-width:0;padding:.7rem .95rem;border:1px solid var(--line);
+  border-radius:11px;background:#fbfcff;color:var(--ink);font-size:.95rem;
+}
+.search-panel input::placeholder{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 0}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .9rem;border-radius:999px;font-size:.85rem;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{color:var(--muted);font-size:.88rem;margin:.9rem 0 0}
+.empty{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem;margin-top:1.6rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s, box-shadow .22s, border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(30,45,110,.13);border-color:#cfd8ff}
+.card-media{position:relative;overflow:hidden;background:#e9edfb}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,27,46,.78);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{font-size:1rem;margin:0;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.88rem;line-height:1.7}
+.meta-row{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f4f6ff;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.24rem .7rem;font-size:.8rem;transition:.18s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand-dark);border-color:#c8d2ff}
+.icon-btn.liked{background:#ffece6;border-color:#ffc4b0;color:#d8481f}
+.icon-btn.saved{background:#eaffef;border-color:#b6ecc7;color:#1c8a45}
+
+/* 内容栏 */
+.split{display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem;align-items:start}
+.prose{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.7rem;box-shadow:var(--shadow);
+}
+.prose h2{font-size:1.4rem;margin:0 0 .8rem}
+.prose h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--brand-dark)}
+.prose p{margin:0 0 1rem;color:var(--ink-2);font-size:.96rem}
+.prose ul{margin:0 0 1rem;padding-left:1.15rem;color:var(--ink-2);font-size:.96rem}
+.prose li{margin-bottom:.4rem}
+.side-card{
+  background:linear-gradient(180deg,#ffffff,#f4f7ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+}
+.side-card h3{margin:0 0 .7rem;font-size:1.05rem}
+.rank-list{list-style:none;margin:0;padding:0}
+.rank-list li{
+  display:flex;gap:.7rem;align-items:flex-start;padding:.6rem 0;border-bottom:1px dashed var(--line);
+  font-size:.9rem;color:var(--ink-2);
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-num{
+  flex:0 0 22px;height:22px;border-radius:7px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.78rem;font-weight:700;
+}
+.rank-list li strong{color:var(--ink);font-weight:600}
+
+/* 特性 */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;transition:transform .2s,box-shadow .2s;
+}
+.feat:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(30,45,110,.1)}
+.feat .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-size:1.15rem;margin-bottom:.8rem;
+}
+.feat h3{margin:0 0 .45rem;font-size:1.02rem}
+.feat p{margin:0;color:var(--ink-2);font-size:.9rem;line-height:1.75}
+
+/* FAQ */
+.faq{max-width:860px;margin-top:1.4rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-weight:600;font-size:.97rem;color:var(--ink);
+}
+.faq-q:hover{background:#f6f8ff}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{
+  display:none;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.92rem;line-height:1.8;
+}
+.faq-item.open .faq-a{display:block}
+
+/* 关于/信息条 */
+.info-band{
+  background:linear-gradient(120deg,#2539b8,#3b5bfd 55%,#6a7bff);
+  color:#fff;border-radius:22px;padding:2.2rem 2rem;
+  display:grid;grid-template-columns:1.5fr .9fr;gap:1.8rem;align-items:center;
+}
+.info-band h2{margin:0 0 .7rem;font-size:1.45rem}
+.info-band p{margin:0;color:#dfe4ff;font-size:.96rem;line-height:1.85}
+.info-band .mini{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  border-radius:14px;padding:1.1rem 1.2rem;
+}
+.info-band .mini b{display:block;font-size:1.5rem;line-height:1.2}
+.info-band .mini small{color:#dfe4ff;font-size:.84rem}
+.info-band .mini + .mini{margin-top:.8rem}
+
+/* 页脚 */
+footer{
+  background:#101634;color:#c7cdeb;padding:2.6rem 0 1.6rem;margin-top:2.4rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer p{font-size:.87rem;color:#9aa3c9;margin:0 0 .6rem;line-height:1.8}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem;font-size:.87rem}
+footer li a{color:#9aa3c9;transition:color .18s}
+footer li a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8590bd;
+}
+
+/* 顶部返回 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);box-shadow:var(--shadow);
+  display:grid;place-items:center;font-size:1rem;opacity:0;pointer-events:none;
+  transition:opacity .25s, transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .info-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.3rem}
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .6rem}
+  .hero{padding:2.2rem 0 1.8rem}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .feat-grid{grid-template-columns:1fr}
+  .prose{padding:1.25rem 1.15rem}
+  .info-band{padding:1.7rem 1.3rem}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="满星影视大全在线观看首页">
+      <span class="mark" aria-hidden="true">★</span>
+      满星影视大全在线观看
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot">热播推荐</a>
+      <a href="#library">影视库</a>
+      <a href="#guide">观看指南</a>
+      <a href="#feature">平台特色</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">✨ 每日更新 · 高清片源 · 多端同步</span>
+        <h1 id="heroTitle"><em>满星影视大全在线观看</em>，一站看遍好片与热剧</h1>
+        <p class="lead">满星影视大全在线观看聚合电影、电视剧、动漫、综艺与纪录片，提供清晰分区的片单、题材筛选与快速检索能力。打开网页即可浏览最新上线的热播内容，按心情挑片、按榜单追更，把碎片时间变成沉浸式的观影时光。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入影视库 →</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>42,000+</b><small>收录影片</small></div>
+          <div><b>6,800+</b><small>连载剧集</small></div>
+          <div><b>120+</b><small>细分题材</small></div>
+          <div><b>每日</b><small>片单更新</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1100&q=80" alt="满星影视大全在线观看的影院银幕与观众席场景，呈现高清观影氛围" loading="eager" width="1100" height="756">
+      </div>
+    </div>
+  </section>
+
+  <!-- 热播推荐 -->
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Now Trending</span>
+        <h2 id="hotTitle">满星影视大全在线观看 · 本周热播推荐</h2>
+        <p>根据近期搜索热度、讨论量与完播表现整理出的热门片单，涵盖悬疑、都市情感、科幻、动画与纪实等方向，帮你在满星影视大全在线观看中迅速锁定值得花时间的内容。</p>
+      </div>
+
+      <div class="grid grid-3" id="hotGrid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="悬疑电影《雾港迷踪》海报感的夜间港口画面" loading="lazy" width="700" height="438">
+            <span class="tag">悬疑 · 电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾港迷踪》</h3>
+            <p>一艘夜航货轮带出三年前的旧案，船员的证词前后矛盾。导演用潮湿的光影与克制的对白，铺开一条层层反转的追凶线。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-label="喜">👍 <span class="like-num">1286</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="都市情感剧《晚风来信》的黄昏城市街景" loading="lazy" width="700" height="438">
+            <span class="tag">都市 · 剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>《晚风来信》</h3>
+            <p>一对分手七年的旧友因一封没寄出的信重新交集。剧集用大量生活细节还原普通人的职业困境与情感选择，节奏舒缓而扎实。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-label="喜">👍 <span class="like-num">964</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=80" alt="科幻电影《轨道之上》的太空与行星画面" loading="lazy" width="700" height="438">
+            <span class="tag">科幻 · 电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《轨道之上》</h3>
+            <p>空间站失联七十二小时，地面控制中心与舱内乘员必须各自做出抉择。影片的硬核设定与情感张力取得平衡，适合科幻迷反复细看。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-label="喜">👍 <span class="like-num">1520</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影视库 + 搜索筛选 -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libTitle">影视库：在满星影视大全在线观看里按题材找片</h2>
+        <p>输入片名或关键词即可实时过滤下方内容，也可以点击题材标签快速切换。所有条目均来自满星影视大全在线观看的常规片单归类，检索结果即时反馈，无需刷新页面。</p>
+      </div>
+
+      <div class="search-panel" role="search">
+        <input type="search" id="searchInput" placeholder="搜索片名、题材或导演，例如：悬疑、动画、纪录片…" aria-label="搜索影视内容">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+        <button class="btn btn-ghost" id="resetBtn" type="button">重置</button>
+      </div>
+
+      <div class="chips" id="chips" aria-label="题材筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="悬疑">悬疑</button>
+        <button class="chip" data-tag="都市">都市</button>
+        <button class="chip" data-tag="科幻">科幻</button>
+        <button class="chip" data-tag="动画">动画</button>
+        <button class="chip" data-tag="纪实">纪实</button>
+        <button class="chip" data-tag="综艺">综艺</button>
+      </div>
+      <p class="result-tip" id="resultTip">当前显示 8 条内容</p>
+
+      <div class="grid grid-4" id="libGrid">
+        <article class="card" data-tags="悬疑 电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=80" alt="悬疑片《第七封信》的暗调室内画面" loading="lazy" width="700" height="438">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>第七封信</h3>
+            <p>一封迟到的家信牵出小镇三十年的秘密，叙事干净，线索回收完整。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">612</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=80" alt="都市剧《白班与夜班》的现代办公空间场景" loading="lazy" width="700" height="438">
+            <span class="tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>白班与夜班</h3>
+            <p>聚焦城市夜间工作者群像，用十二个夜晚串起不同职业的真实处境。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">738</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="科幻 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="科幻剧《星尘协议》的地球夜景与数据光轨" loading="lazy" width="700" height="438">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>星尘协议</h3>
+            <p>近未来城邦的能源分配系统被改写，一群工程师试图找回被删除的日志。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">1045</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="动画 电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=700&q=80" alt="动画电影《云上有座城》的手绘风天空画面" loading="lazy" width="700" height="438">
+            <span class="tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>云上有座城</h3>
+            <p>以手绘质感呈现漂浮城市的铁路巡游，配乐轻盈，适合全家一同观看。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">891</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="纪实 纪录片">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="纪实片《山脊之上》的高原山脊与云雾风光" loading="lazy" width="700" height="438">
+            <span class="tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <p>跟拍三支地质勘测小队跨越四季，记录高海拔地区的变迁与坚守。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">402</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="综艺 综艺">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=80" alt="综艺节目《周末练声房》的舞台灯光与话筒" loading="lazy" width="700" height="438">
+            <span class="tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末练声房</h3>
+            <p>素人歌手与乐队在限定时间内完成改编，舞台呈现与幕后排练同样精彩。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">556</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 剧集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="悬疑剧《雪线证词》的雪山夜景画面" loading="lazy" width="700" height="438">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雪线证词</h3>
+            <p>雪崩封路，被滞留的七名旅客成为互相质疑的对象，节奏紧凑悬念密集。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">978</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="都市 电影">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=700&q=80" alt="都市电影《玻璃幕墙》的现代建筑外立面" loading="lazy" width="700" height="438">
+            <span class="tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃幕墙</h3>
+            <p>一位建筑设计师在项目中面对理想与现实的落差，人物刻画克制而真实。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn">👍 <span class="like-num">489</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的影视内容，请更换关键词或切换题材标签再试一次。</div>
+    </div>
+  </section>
+
+  <!-- 观看指南 + 榜单 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">满星影视大全在线观看使用指南</h2>
+        <p>从进入页面到找到想看的片子，只需要几个简单步骤。以下说明帮助你更高效地使用满星影视大全在线观看的检索、筛选与片单功能。</p>
+      </div>
+
+      <div class="split">
+        <div class="prose">
+          <h2>四步完成一次顺畅的观影选择</h2>
+          <h3>第一步：用关键词快速定位</h3>
+          <p>顶部搜索框支持片名、题材、导演与年份的组合输入。例如输入“悬疑”会返回全部悬疑方向的电影与剧集，输入具体片名则直接命中对应条目。检索过程中页面会即时刷新结果数量，方便你判断是否需要调整词条。满星影视大全在线观看的搜索逻辑以内容相关度为优先，片名完全匹配的条目会排在前列。</p>
+          <h3>第二步：按题材标签缩小范围</h3>
+          <p>下方题材标签覆盖悬疑、都市、科幻、动画、纪实与综艺六大类，点击即可切换。标签与搜索框可以叠加使用：先选“科幻”，再输入“剧集”，结果会同时满足两个条件。这种组合方式特别适合已经明确偏好、只想快速翻阅候选内容的用户。</p>
+          <h3>第三步：参考热度与口碑</h3>
+          <p>每张卡片下方的点赞数反映近期讨论热度，收藏按钮可以帮你把候选条目临时记下来。热度高不等于适合自己，建议结合剧情简介判断：喜欢强情节推进的可以从悬疑与科幻入手，偏好生活质感与情绪细腻表达的，都市与纪实往往更对味。</p>
+          <h3>第四步：建立自己的追更清单</h3>
+          <p>把感兴趣的条目加入收藏后，可以在同一浏览器中反复查看。对于连载中的剧集，建议优先关注更新时间稳定、单集时长在四十到五十分钟的条目，更容易与日常作息匹配。满星影视大全在线观看每周整理一次片单，帮助你从大量内容中筛出值得优先观看的部分。</p>
+          <h3>适合不同场景的观影建议</h3>
+          <ul>
+            <li><strong>通勤碎片时间：</strong>优先选择单集二十分钟左右的短剧与动画，节奏轻快、切入点明确。</li>
+            <li><strong>周末完整时段：</strong>适合长片电影或高口碑剧集，配合清晰的字幕与稳定的画面观感。</li>
+            <li><strong>家庭共同观看：</strong>手绘动画与温馨题材的纪实内容冲突较少，适合多年龄层一起欣赏。</li>
+            <li><strong>深度内容偏好：</strong>悬疑与科幻方向通常需要更完整的注意力投入，建议在安静环境下观看。</li>
+          </ul>
+        </div>
+
+        <aside class="side-card">
+          <h3>本周人气榜</h3>
+          <ol class="rank-list">
+            <li><span class="rank-num">1</span><span><strong>《轨道之上》</strong>——太空题材的硬核设定与情感抉择。</span></li>
+            <li><span class="rank-num">2</span><span><strong>《雾港迷踪》</strong>——潮湿夜色里的多线反转追凶。</span></li>
+            <li><span class="rank-num">3</span><span><strong>《星尘协议》</strong>——近未来城邦的能源谜题。</span></li>
+            <li><span class="rank-num">4</span><span><strong>《雪线证词》</strong>——封闭空间里的七人博弈。</span></li>
+            <li><span class="rank-num">5</span><span><strong>《晚风来信》</strong>——七年后重新开始的一场对话。</span></li>
+            <li><span class="rank-num">6</span><span><strong>《云上有座城》</strong>——轻盈治愈的手绘巡游。</span></li>
+          </ol>
+          <p style="margin-top:1rem;font-size:.86rem;color:var(--muted)">榜单按近七日播放热度与收藏增量综合计算，每周一更新。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台特色 -->
+  <section id="feature" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Features</span>
+        <h2 id="featTitle">满星影视大全在线观看的平台特色</h2>
+        <p>从页面加载到内容组织，我们把观影体验拆解为可感知的细节，让寻找片源这件事变得更省时间。</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>即时检索反馈</h3>
+          <p>输入关键词的同时过滤结果，结果数量同步更新。无须跳转页面，也不必反复刷新，找到目标内容的时间被压缩到几秒钟以内。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>题材分类清晰</h3>
+          <p>悬疑、都市、科幻、动画、纪实、综艺六大方向，每部作品都有明确的题材归属，避免因信息堆叠造成选择困难。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端自适应</h3>
+          <p>从手机到大屏桌面，页面布局随屏幕宽度自动调整，卡片比例、字号与间距同步优化，抬手即用、阅读不费力。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">🖼️</div>
+          <h3>画面信息完整</h3>
+          <p>每部作品配有与内容对应的封面图与简介文字，快速浏览即可判断题材方向与情绪基调，降低误点概率。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>片单持续更新</h3>
+          <p>热播推荐与题材库每周整理一次，结合近期讨论热度补充新条目，长期使用也能保持内容新鲜度。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">🪶</div>
+          <h3>轻量顺滑交互</h3>
+          <p>动效克制、反馈明确：悬停有层次、收藏有状态、筛选有提示，既不打断浏览节奏，也让每次操作都清晰可见。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于满星影视大全在线观看的常见问题</h2>
+        <p>以下问题来自用户的常见咨询，涉及检索方式、片单更新与观看建议，点击标题即可展开答案。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">满星影视大全在线观看怎么快速找到想看的片子？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">最直接的方式是使用页面顶部的搜索框，输入片名或题材关键词即可实时过滤结果。如果只想按方向浏览，可以先点击题材标签，再在结果中用关键词二次筛选，两步组合通常能把候选范围缩小到十条以内。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的点赞数和收藏有什么作用？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">点赞数体现近期的讨论热度，可作为热度参考；收藏则是你自己的私人记号，用于临时存放候选条目。两者的状态都会在页面上即时变化，方便你回看自己的浏览路径。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">热播推荐多久更新一次？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">热播推荐与本周人气榜按周更新，通常在每周一完成调整。题材库中的条目会在有新内容上线时陆续补充，版面顺序也会随热度变化做出调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机端浏览体验如何？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">页面采用移动端优先的响应式设计，导航在窄屏下自动折叠为按钮，卡片由多列变为单列，字体与间距按屏幕宽度缩放，保证在手机上也能顺畅检索与阅读。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">找不到某部片子怎么办？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以先尝试更换关键词，例如用题材词或导演名替代完整片名；也可以把题材标签切换为“全部”后再检索。如果仍无结果，说明该条目暂未纳入当前片单，可等待后续更新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何给不同场景挑选合适的剧集？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">碎片时间建议选择二十分钟左右的短剧或动画；完整时段适合长片电影与高口碑连载剧集；家庭共看则优先考虑手绘动画与温和的纪实内容。观看指南板块中有更具体的场景建议。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="info-band">
+        <div>
+          <h2 id="aboutTitle">关于满星影视大全在线观看</h2>
+          <p>满星影视大全在线观看是一个以“高效找到想看的影视内容”为核心目标的中文影视聚合页面。我们把影片、剧集、动画、综艺与纪实内容按照题材归类，配合实时检索与标签筛选，让每一次浏览都有明确的方向。页面强调清晰的信息层级与舒适的阅读节奏：封面图承担第一眼的判断，简介文字补充内容基调，热度与收藏帮助你在多个候选中做出选择。我们相信，好的影视导航不是把内容堆到眼前，而是帮你在有限的时间里少走弯路，把注意力留给真正喜欢的故事。</p>
+        </div>
+        <div>
+          <div class="mini">
+            <b>8 个</b>
+            <small>当前精选条目，覆盖六大题材方向</small>
+          </div>
+          <div class="mini">
+            <b>每周更新</b>
+            <small>热播推荐与人气榜同步调整</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>满星影视大全在线观看</h4>
+        <p>聚合电影、剧集、动画、综艺与纪实内容，提供题材分类、实时检索与每周片单，帮助你在满星影视大全在线观看中快速找到值得观看的作品。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#hot">热播推荐</a></li>
+          <li><a href="#library">影视库</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#feature">平台特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">检索技巧</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#library">题材筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#library">悬疑与推理</a></li>
+          <li><a href="#library">都市与情感</a></li>
+          <li><a href="#library">科幻与太空</a></li>
+          <li><a href="#library">动画与纪实</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 满星影视大全在线观看 · 内容片单持续更新</span>
+      <span>本页仅作影视导航与信息展示之用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已为这部作品点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏清单');
+      }
+    });
+  });
+
+  /* 搜索与筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resetBtn = document.getElementById('resetBtn');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = document.querySelectorAll('#libGrid .card');
+  var resultTip = document.getElementById('resultTip');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase() + ' ' + (card.getAttribute('data-tags') || '').toLowerCase();
+      var tagOk = currentTag === 'all' || (card.getAttribute('data-tags') || '').indexOf(currentTag) !== -1;
+      var textOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultTip.textContent = '当前显示 ' + visible + ' 条内容';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选内容' : '请输入关键词');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  resetBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    currentTag = 'all';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "满星影视大全在线观看",
+  "url": "https://www.manxing-movie.example/",
+  "description": "满星影视大全在线观看，聚合电影、电视剧、动漫与综艺资源，提供高清流畅播放与片单推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.manxing-movie.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "满星影视大全在线观看",
+  "slogan": "一站看遍好片与热剧",
+  "description": "以高效检索与清晰题材分类为核心的影视聚合页面，覆盖悬疑、都市、科幻、动画、纪实与综艺内容。"
+}
+</script>
+
+</body>
+</html>
